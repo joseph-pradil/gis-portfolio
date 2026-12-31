@@ -10,9 +10,25 @@ Data and GIS analyst with utility-infrastructure experience. I work in utility n
 - **GIS:** ArcGIS Pro, ArcGIS Online, Experience Builder, StoryMaps
 - **Data engineering:** Databricks, PySpark, Delta tables, SQL (joins, window functions, CTEs)
 - **Database:** PostGIS, SQL
-- **Visualization:** Tableau, folium, matplotlib, ArcGIS Dashboards
+- **Visualization:** Power BI (DAX), Tableau, folium, matplotlib, ArcGIS Dashboards
+- **Automation:** Excel VBA
 
 ## Projects
+
+### Unaccounted-for Gas in Arkansas (Power BI, SQL, Excel VBA)
+
+A Power BI dashboard on lost and unaccounted-for gas (LUFG) from federal gas utility reports, plus an Excel VBA tool that checks daily meter volumes.
+
+**Decision this supports:** Which utilities and which meters deserve a second look first.
+
+**Key findings:**
+- Cleaned 23,486 federal reports from 1,591 gas companies in SQL and compared Arkansas with the US median using 5 DAX measures
+- The largest Arkansas system reported below the state average every year from 2022 to 2025, but swung between 0% and 3.32%
+- The VBA macro flagged 14 of 360 sample meter readings for review
+
+**Data:** PHMSA gas distribution annual reports (public); sample meter data made up for the Excel tool
+
+- [View Project & Code](https://github.com/joseph-pradil/gis-portfolio/tree/main/gas-lufg)
 
 ### Data Quality Pipeline on Databricks
 
